@@ -95,3 +95,5 @@ func TiRtcSubscribeAudio(hconn ConnHandle, streamID uint8) error {
 func TiRtcUnsubscribeAudio(hconn ConnHandle, streamID uint8) error {
 	return ErrUnavailable
 }
+
+func TiRtcSetAudioRedundancyLossThreshold(percent int) int { return -1 }

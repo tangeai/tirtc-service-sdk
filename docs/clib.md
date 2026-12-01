@@ -16,7 +16,7 @@ Go SDK 只依赖公开的 `tiRTC.h` API，不暴露或要求使用本仓库中�
 本 Git 仓库不保存原生库二进制文件。请从以下地址下载 SDK：
 
 ```text
-https://repo-sdk.tange-ai.com/repository/tirtc-sdks/ci/linux-x86_64-desktop/tirtc__linux-x86_64-desktop__webrtc-linux-clang__e84eff7__20260714-112702__standard/tirtc__linux-x86_64-desktop__webrtc-linux-clang__e84eff7__20260714-112702__standard.tgz
+https://repo-sdk.tange-ai.com/repository/tirtc-sdks/releases/linux-x86_64-desktop/tirtc__linux-x86_64-desktop__webrtc-linux-clang__v2.6.3__standard/tirtc__linux-x86_64-desktop__webrtc-linux-clang__v2.6.3__standard.tgz
 ```
 
 安装命令见 `clib/README.md`。Go SDK 需要：

@@ -64,3 +64,9 @@ func Uninit() {
 func GetVersion() string {
 	return tirtcclib.TiRtcGetVersion()
 }
+
+// SetAudioRedundancyLossThreshold 设置全局音频冗余丢包阈值，返回实际生效的百分比。
+// 输入限制在 0～100，默认 stub 或原生能力不可用时返回 -1。
+func SetAudioRedundancyLossThreshold(percent int) int {
+	return tirtcclib.TiRtcSetAudioRedundancyLossThreshold(percent)
+}
