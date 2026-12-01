@@ -5,13 +5,13 @@
 Go SDK 使用以下 SDK 包：
 
 ```text
-https://repo-sdk.tange-ai.com/repository/tirtc-sdks/ci/linux-x86_64-desktop/tirtc__linux-x86_64-desktop__webrtc-linux-clang__e84eff7__20260714-112702__standard/tirtc__linux-x86_64-desktop__webrtc-linux-clang__e84eff7__20260714-112702__standard.tgz
+https://repo-sdk.tange-ai.com/repository/tirtc-sdks/releases/linux-x86_64-desktop/tirtc__linux-x86_64-desktop__webrtc-linux-clang__v2.6.3__standard/tirtc__linux-x86_64-desktop__webrtc-linux-clang__v2.6.3__standard.tgz
 ```
 
 使用 `tirtc_clib` 构建标签构建前，先下载并安装原生库：
 
 ```bash
-TIRTC_SDK_URL='https://repo-sdk.tange-ai.com/repository/tirtc-sdks/ci/linux-x86_64-desktop/tirtc__linux-x86_64-desktop__webrtc-linux-clang__e84eff7__20260714-112702__standard/tirtc__linux-x86_64-desktop__webrtc-linux-clang__e84eff7__20260714-112702__standard.tgz'
+TIRTC_SDK_URL='https://repo-sdk.tange-ai.com/repository/tirtc-sdks/releases/linux-x86_64-desktop/tirtc__linux-x86_64-desktop__webrtc-linux-clang__v2.6.3__standard/tirtc__linux-x86_64-desktop__webrtc-linux-clang__v2.6.3__standard.tgz'
 tmp_dir="$(mktemp -d)"
 curl -fsSL --retry 3 "$TIRTC_SDK_URL" | tar -xz -C "$tmp_dir"
 sdk_dir="$(find "$tmp_dir" -mindepth 1 -maxdepth 1 -type d | head -n 1)"

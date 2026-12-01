@@ -243,3 +243,8 @@ func TiRtcSubscribeAudio(hconn ConnHandle, streamID uint8) error {
 func TiRtcUnsubscribeAudio(hconn ConnHandle, streamID uint8) error {
 	return ErrorFromCode(int(C.TiRtcUnsubscribeAudio(C.tirtc_conn_t(hconn), C.uint8_t(streamID))))
 }
+
+// TiRtcSetAudioRedundancyLossThreshold returns the threshold accepted by the native SDK.
+func TiRtcSetAudioRedundancyLossThreshold(percent int) int {
+	return int(C.TiRtcSetAudioRedundancyLossThreshold(C.int(min(100, max(0, percent)))))
+}
