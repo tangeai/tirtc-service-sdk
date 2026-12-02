@@ -17,9 +17,15 @@ const (
 	TiRtcOptWakeup           Option = 6
 	TiRtcOptRestrictedNet    Option = 7
 	TiRtcOptMaxSendBuffer    Option = 8
-	TiRtcOptAppID            Option = 9
-	TiRtcOptClientID         Option = 10
-	TiRtcOptConnectCacheSize Option = 11
+	TiRtcOptConnectCache     Option = 9
+	TiRtcOptAppID            Option = 10
+	TiRtcOptClientID         Option = 11
+	TiRtcOptTGTRPPollTimeout Option = 12
+	TiRtcOptSDKTaskPriority  Option = 13
+
+	// Deprecated: TiRTC uses this option as an on/off connect-cache switch,
+	// not a cache size. Use TiRtcOptConnectCache instead.
+	TiRtcOptConnectCacheSize = TiRtcOptConnectCache
 )
 
 // SystemEvent maps to tiRTC.h TIRTCSYSEVENT.
